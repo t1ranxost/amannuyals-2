@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Эммануил · церковь</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <!-- ===== ШАПКА ===== -->
+  <header class="header">
+    <div class="header-left">
+      <span class="phone">+7 965 395 71 81</span>
+    </div>
+    <div class="header-center">
+      <input type="text" id="searchInput" placeholder="Поиск по странице..." class="search-input" />
+    </div>
+    <div class="header-right">
+      <a href="https://vk.ru/club234503430" target="_blank" class="vk-btn">VK</a>
+      <button class="menu-dots" id="menuToggle" aria-label="Меню">⋮</button>
+    </div>
+  </header>
+
+  <!-- ===== БОКОВОЕ МЕНЮ ===== -->
+  <nav class="side-menu" id="sideMenu">
+    <ul>
+      <li><a href="#" data-tab="main">Главная</a></li>
+      <li><a href="#" data-tab="charter">Устав</a></li>
+      <li><a href="#" data-tab="ministers">Служители Церкви</a></li>
+      <li><a href="#" data-tab="events">Мероприятия</a></li>
+      <li><a href="#" data-tab="feedback">Обратная Связь</a></li>
+    </ul>
+  </nav>
+
+  <!-- ===== ОСНОВНОЙ КОНТЕНТ ===== -->
+  <main class="main-content" id="mainContent">
+
+    <!-- ===== ГЛАВНАЯ ===== -->
+    <section id="tab-main" class="tab-section active">
+      <div class="hero-fullscreen">
+        <div class="hero-image"></div>
+        <div class="hero-overlay">
+          <h1>Церковь Эммануил</h1>
+          <p class="sub">учетный номер 7718010245</p>
+          <p class="founded">основана 21 октября 2024</p>
+          <button class="btn-write" id="writeBtn">Написать</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== УСТАВ ===== -->
+    <section id="tab-charter" class="tab-section">
+      <div class="content-card charter-card">
+        <div class="charter-header">
+          <h2>Устав церкви Эммануил</h2>
+          <p class="charter-subtitle">Основные положения и принципы</p>
+        </div>
+        <div class="charter-items">
+          <div class="charter-item">
+            <span class="charter-number">01</span>
+            <div class="charter-text">
+              <h3>Основание</h3>
+              <p>Церковь Эммануил основана на библейских принципах и христианских ценностях.</p>
+            </div>
+          </div>
+          <div class="charter-item">
+            <span class="charter-number">02</span>
+            <div class="charter-text">
+              <h3>Руководство</h3>
+              <p>Руководство осуществляется пастором и советом церкви на основе демократических принципов.</p>
+            </div>
+          </div>
+          <div class="charter-item">
+            <span class="charter-number">03</span>
+            <div class="charter-text">
+              <h3>Служения</h3>
+              <p>Все служения проводятся во славу Бога и для назидания верующих, с соблюдением порядка.</p>
+            </div>
+          </div>
+          <div class="charter-item">
+            <span class="charter-number">04</span>
+            <div class="charter-text">
+              <h3>Открытость</h3>
+              <p>Церковь открыта для всех, кто ищет истину и хочет следовать за Христом.</p>
+            </div>
+          </div>
+          <div class="charter-item">
+            <span class="charter-number">05</span>
+            <div class="charter-text">
+              <h3>Утверждение</h3>
+              <p>Устав утвержден общим собранием членов церкви 21 октября 2024 года.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== СЛУЖИТЕЛИ ЦЕРКВИ ===== -->
+    <section id="tab-ministers" class="tab-section">
+      <div class="content-card">
+        <h2>Служители Церкви</h2>
+        <div class="ministers-grid">
+          <div class="minister-item left">
+            <div class="minister-photo" style="background: linear-gradient(135deg, #6a8d9e, #4a6d7e);"></div>
+            <div class="minister-info">
+              <h3>Гончукова Галина Владимировна</h3>
+              <p class="minister-title">Пастор</p>
+              <p>Духовный лидер церкви, проповедник и наставник.</p>
+            </div>
+          </div>
+          <div class="minister-item right">
+            <div class="minister-photo" style="background: linear-gradient(135deg, #8a7a6a, #6a5a4a);"></div>
+            <div class="minister-info">
+              <h3>Доронов Вячеслав Алексеевич</h3>
+              <p class="minister-title">Музыкальный руководитель</p>
+              <p>Ответственный за музыкальное служение и хор.</p>
+            </div>
+          </div>
+          <div class="minister-item left">
+            <div class="minister-photo" style="background: linear-gradient(135deg, #5f7a6a, #3f5a4a);"></div>
+            <div class="minister-info">
+              <h3>Иванейчик Сергей Васильевич</h3>
+              <p class="minister-title">Дьякон</p>
+              <p>Помощь в организации служений и забота о прихожанах.</p>
+            </div>
+          </div>
+          <div class="minister-item left" style="margin-top: 0;">
+            <div class="minister-photo" style="background: linear-gradient(135deg, #7a6a8a, #5a4a6a);"></div>
+            <div class="minister-info">
+              <h3>Доронова Юлия Владимировна</h3>
+              <p class="minister-title">Дьякон</p>
+              <p>Социальное служение и работа с детьми.</p>
+            </div>
+          </div>
+          <div class="minister-item right">
+            <div class="minister-photo" style="background: linear-gradient(135deg, #8a7a5a, #6a5a3a);"></div>
+            <div class="minister-info">
+              <h3>Короткова Галина Гермовна</h3>
+              <p class="minister-title">Старейшина Церкви</p>
+              <p>Духовный советник и хранитель традиций.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== МЕРОПРИЯТИЯ (с модальными окнами) ===== -->
+    <section id="tab-events" class="tab-section">
+      <div class="content-card">
+        <h2>Мероприятия</h2>
+        <p class="events-hint">Нажмите на карточку для подробной информации</p>
+        <div class="event-cards">
+          <div class="event-card" data-event="missions" style="border-left-color: #e88a5a;">
+            <div class="event-icon">✈️</div>
+            <h3>Миссионерские поездки</h3>
+            <p>Белоруссия, Курск, Самара, Владикавказ, Кузбасс, Ростов-на-Дону</p>
+            <span class="event-tag">2024-2025</span>
+          </div>
+          <div class="event-card" data-event="maripol" style="border-left-color: #5a9e8a;">
+            <div class="event-icon">❤️</div>
+            <h3>Помощь в Мариуполе</h3>
+            <p>Оказание помощи пострадавшим детям и семьям</p>
+            <span class="event-tag">гуманитарная миссия</span>
+          </div>
+          <div class="event-card" data-event="music" style="border-left-color: #b07aae;">
+            <div class="event-icon">🎵</div>
+            <h3>Концерты духовной музыки</h3>
+            <p>Ежегодные выступления хора и музыкальных групп</p>
+            <span class="event-tag">культурное служение</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== ОБРАТНАЯ СВЯЗЬ ===== -->
+    <section id="tab-feedback" class="tab-section">
+      <div class="content-card feedback-card">
+        <h2>Обратная связь</h2>
+        <p class="feedback-subtitle">Свяжитесь с нами любым удобным способом</p>
+        <div class="feedback-grid">
+          <div class="feedback-item">
+            <div class="feedback-icon">📱</div>
+            <div class="feedback-content">
+              <h3>Мобильный</h3>
+              <a href="tel:+79653957181" class="feedback-link">+7 965 395 71 81</a>
+            </div>
+          </div>
+          <div class="feedback-item">
+            <div class="feedback-icon">✉️</div>
+            <div class="feedback-content">
+              <h3>Email</h3>
+              <a href="mailto:max@emmanuel.ru" class="feedback-link">max@emmanuel.ru</a>
+            </div>
+          </div>
+          <div class="feedback-item">
+            <div class="feedback-icon">🌐</div>
+            <div class="feedback-content">
+              <h3>VK</h3>
+              <a href="https://vk.ru/club234503430" target="_blank" class="feedback-link">vk.ru/club234503430</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== МОДАЛЬНОЕ ОКНО ДЛЯ МЕРОПРИЯТИЙ ===== -->
+  <div class="modal-overlay" id="eventModal">
+    <div class="modal-content">
+      <button class="modal-close" id="modalClose">✕</button>
+      <div id="modalBody"></div>
+    </div>
+  </div>
+
+  <!-- ===== ПОДВАЛ ===== -->
+  <footer class="footer">
+    <p>© 2026 Церковь Эммануил · учетный номер 7718010245</p>
+  </footer>
+
+</body>
+</html>
